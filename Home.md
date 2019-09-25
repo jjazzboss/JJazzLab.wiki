@@ -1,4 +1,4 @@
-# Welcome !
+# Welcome to the JJazzLab-X Wiki !
 
 JazzLab-X is an open-source platform dedicated to backing tracks generation -some people prefer to say “auto-accompaniment applications”.
 
