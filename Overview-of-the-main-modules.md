@@ -37,7 +37,7 @@ Control the music playback (start, pause, etc.).
 The model for a rhythm (=a style). Also define the RhythmProvider interface which should be implemented by third-party rhythm generation engines.
 
 **RhythmDatabase**
-Manage the available rhythms on the system. Upon startup the RhythmDatabase scans the available RhythmProvider implementations which provide the rhythm implementations.
+Manage the available rhythms on the system. Upon startup the RhythmDatabase scans the available RhythmProvider implementations which provide the rhythm instances.
 
 **RhythmMusicGeneration**
 Utility classes for music generation.
