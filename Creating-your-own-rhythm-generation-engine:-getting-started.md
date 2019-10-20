@@ -16,9 +16,11 @@ You can find a very simple example of a `RhythmProvider` implementation in the `
 
 ## The Rhythm and MidiMusicGenerator interface
 
-The Rhythm object describes the rhythm (name for example "samba-fast", description, preferred tempo, ternary/binary feel, ...) and its features : time signature and music generation parameters. The rhythm generation engine itself (the algorithm) is provided via a MidiMusicGenerator object which must be put in the Lookup of the Rhythm object. The general Netbeans mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
+The `Rhythm` object describes the rhythm (name, for example "samba-fast", description, preferred tempo, ternary/binary feel, ...) and its features : time signature and music generation parameters. The rhythm generation engine itself (the algorithm) is provided via a `MidiMusicGenerator` object which must be put in the lookup of the Rhythm object. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
 
-When user presses the Play button, JJazzLab-X will call the selected Rhythm's 
+The `MidiMusicGenerator` interface is defined in the `RhythmMusicGeneration` module (`package org.jjazz.rhythmmusicgeneration`).
+
+When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MidiMusicGenerator implementation of the selected rhythm, pass it the context data, wait for the Midi sequence data to be returned, then start the sequence.
 
 
 
