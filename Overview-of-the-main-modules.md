@@ -1,4 +1,4 @@
-JJazzLab-X relies on the Netbeans platform which is a modular infrastructure. You'll find below the most important modules of JJazzLab-X.
+JJazzLab-X relies on the [Netbeans Platform](https://netbeans.org/features/platform/features.html) which provides a modular infrastructure. You'll find below the most important modules of JJazzLab-X.
 
 **ActiveSong** 
 Manage the active song. JJazzLab-X can open several songs in parallel, but only the active one is allowed to send Midi data.
@@ -25,10 +25,7 @@ All the harmony related base classes, Note, Degree, TimeSignature, ChordSymbol, 
 General Midi related classes.
 
 **MidiMix**
-The model to store instruments and settings (e.g. which Midi bank/program change for the piano voice, which volume, reverb, transposition, etc.) for a song. Also contains the MidiMixManager which associates a MidiMix to a song.
-
-**MidiSynth**
-The model to store instruments of a Midi sound module (e.g. a Yamaha MOXF8, a Roland sound canvas, etc.).
+The model to store a set of instruments and settings (e.g. which Midi bank/program change for the piano voice, which volume, reverb, transposition, etc.). Also contains the MidiMixManager which associates a MidiMix to a song object.
 
 **MixConsole**
 The graphical editor for a MidiMix object.
@@ -37,10 +34,10 @@ The graphical editor for a MidiMix object.
 Control the music playback (start, pause, etc.).
 
 **Rhythm**
-The model for a rhythm (=a style) and rhythm providers.
+The model for a rhythm (=a style). Also define the RhythmProvider interface which should be implemented by third-party rhythm generation engines.
 
 **RhythmDatabase**
-Manage the available rhythms on the system.
+Manage the available rhythms on the system. Upon startup the RhythmDatabase scans the available RhythmProvider implementations which provide the rhythm implementations.
 
 **RhythmMusicGeneration**
 Utility classes for music generation.
@@ -48,15 +45,14 @@ Utility classes for music generation.
 **Song**
 The model for a song. A song mainly contains a chord leadsheet and a song structure. 
 
-**songmanager**
-**songstructure**
-**ui.cl_editor**
-**ui.flatcomponents**
-**ui.itemrenderer**
-**ui.mixconsole**
-**ui.musiccontrolactions**
-**ui.rl_editor**
-**ui.rpteditor**
-**ui.utilities**
-**undomanager**
-**xstream**
+**SongEditorManager**
+The central place where all song editors are created (from scratch, loaded from file, etc.) and managed.
+
+**SongStructure**
+The model for a song structure: a list of SongParts.
+
+**SptEditor**
+The graphical editor for a SongPart.
+
+**SS_Editor**
+The graphical editor for a SongStructure object.
