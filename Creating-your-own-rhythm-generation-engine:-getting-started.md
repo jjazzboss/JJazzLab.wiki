@@ -4,7 +4,7 @@ Basically you just need to create your own module which provides an implementati
 
 Your implementation must use the `@ServiceProvider` annotation so that the `RhythmDatabase` instance can automatically find it upon startup. The general Netbeans mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookupDefault). 
 
-When user needs to pick up a rhythm, the rhythm selection dialog shows the found `RhythmProvider` instances (e.g. "Yamaha style based generator") and their list of rhythms (e.g. "jazz", "pop", ...). 
+When user needs to pick up a rhythm, the rhythm selection dialog shows the available `RhythmProvider` instances (e.g. "Yamaha style based generator") and their list of rhythms (e.g. "jazz", "pop", ...). 
 
 The `RhythmProvider` implementation is responsible to provide:
 * An `Info` object (name, description, author, version, uniqueId) 
