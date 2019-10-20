@@ -1,13 +1,13 @@
-JJazzLab-X relies on the Netbeans platform based on a modular infrastructure. You'll find below the most important modules used in JJazzLab-X.
+JJazzLab-X relies on the Netbeans platform which is a modular infrastructure. You'll find below the most important modules used in JJazzLab-X.
 
 **ActiveSong** 
 Manage the active song. JJazzLab-X can open several songs in parallel, but only the active one is allowed to send Midi data.
 
 **BaseX** 
-General Netbeans Layer file customizations (layer.xml) plus some generic actions customizations (save, edit, etc.).
+The Netbeans Layer file customizations (layer.xml) plus some generic actions customizations (save, edit, etc.).
 
 **ChordLeadSheet**
-The model for the chord symbol leadsheet.
+The model for the chord leadsheet: the number of bars and a list of ChordLeadSheetItems : CLI_ChordSymbol (chord symbol at a given position) and CLI_Section (section name and time signatue at a given bar).
 
 **CL_Editor**
 The graphical editor for a ChordLeadSheet object.
@@ -21,16 +21,15 @@ Manage the various files and directories used by JJazzLab-X.
 **Harmony**
 All the harmony related base classes, Note, Degree, TimeSignature, ChordSymbol, ChordType, Scale, etc.
 
-**
+**Midi**
+General Midi related classes.
 
-**helpers**
-**importers**
-**instrumentchooser**
-**instrumentsoptions**
-**leadsheet.chordleadsheet**
-**midi**
-**midimix**
-**midisynth**
+**MidiMix**
+The model to store instruments and their settings  (volume, reverb, transposition, etc.).
+
+**MidiSynth**
+
+
 **musiccontrol**
 **options**
 **popupmenuwindowmenupatch**
