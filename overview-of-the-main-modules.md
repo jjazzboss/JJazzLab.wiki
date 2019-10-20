@@ -1,4 +1,4 @@
-JJazzLab-X relies on the Netbeans platform which is a modular infrastructure. You'll find below the most important modules used in JJazzLab-X.
+JJazzLab-X relies on the Netbeans platform which is a modular infrastructure. You'll find below the most important modules of JJazzLab-X.
 
 **ActiveSong** 
 Manage the active song. JJazzLab-X can open several songs in parallel, but only the active one is allowed to send Midi data.
@@ -25,7 +25,7 @@ All the harmony related base classes, Note, Degree, TimeSignature, ChordSymbol, 
 General Midi related classes.
 
 **MidiMix**
-The model to store instruments and settings (e.g. which Midi bank/program change for the piano voice, which volume, reverb, transposition, etc.) used by a Song.
+The model to store instruments and settings (e.g. which Midi bank/program change for the piano voice, which volume, reverb, transposition, etc.) for a song. Also contains the MidiMixManager which associates a MidiMix to a song.
 
 **MidiSynth**
 The model to store instruments of a Midi sound module (e.g. a Yamaha MOXF8, a Roland sound canvas, etc.).
@@ -37,21 +37,17 @@ The graphical editor for a MidiMix object.
 Control the music playback (start, pause, etc.).
 
 **Rhythm**
-The model for a rhythm (a style).
+The model for a rhythm (=a style) and rhythm providers.
 
 **RhythmDatabase**
 Manage the available rhythms on the system.
 
 **RhythmMusicGeneration**
-ze
+Utility classes for music generation.
 
-**popupmenuwindowmenupatch**
-**quantizer**
-**rhythm**
-**rhythm.database**
-**rhythmmusicgeneration**
-**rhythms**
-**song**
+**Song**
+The model for a song. A song mainly contains a chord leadsheet and a song structure. 
+
 **songmanager**
 **songstructure**
 **ui.cl_editor**
