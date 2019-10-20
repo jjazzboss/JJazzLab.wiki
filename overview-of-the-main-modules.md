@@ -25,13 +25,26 @@ All the harmony related base classes, Note, Degree, TimeSignature, ChordSymbol, 
 General Midi related classes.
 
 **MidiMix**
-The model to store instruments and their settings  (volume, reverb, transposition, etc.).
+The model to store instruments and settings (e.g. which Midi bank/program change for the piano voice, which volume, reverb, transposition, etc.) used by a Song.
 
 **MidiSynth**
+The model to store instruments of a Midi sound module (e.g. a Yamaha MOXF8, a Roland sound canvas, etc.).
 
+**MixConsole**
+The graphical editor for a MidiMix object.
 
-**musiccontrol**
-**options**
+**MusicControl**
+Control the music playback (start, pause, etc.).
+
+**Rhythm**
+The model for a rhythm (a style).
+
+**RhythmDatabase**
+Manage the available rhythms on the system.
+
+**RhythmMusicGeneration**
+ze
+
 **popupmenuwindowmenupatch**
 **quantizer**
 **rhythm**
