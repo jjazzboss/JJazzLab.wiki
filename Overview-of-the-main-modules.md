@@ -7,7 +7,7 @@ Manage the active song. JJazzLab-X can open several songs in parallel, but only 
 The Netbeans Layer file customizations (layer.xml) plus some generic actions customizations (save, edit, etc.).
 
 **ChordLeadSheet**
-The model for the chord leadsheet: the number of bars and a list of ChordLeadSheetItems : CLI_ChordSymbol (chord symbol at a given position) and CLI_Section (section name and time signatue at a given bar).
+The model for the chord leadsheet: it defines a number of bars and a list of ChordLeadSheetItems : CLI_ChordSymbol (chord symbol at a given position) and CLI_Section (section name and time signatue at a given bar).
 
 **CL_Editor**
 The graphical editor for a ChordLeadSheet object.
@@ -49,7 +49,7 @@ The model for a song. A song mainly contains a chord leadsheet and a song struct
 The central place where all song editors are created (from scratch, loaded from file, etc.) and managed.
 
 **SongStructure**
-The model for a song structure: a list of SongParts.
+The model for a song structure: a list of SongParts. A SongPart defines a parent CLI_Section (see ChordLeadsheet model), a rhythm, and the value of each of the rhythm parameters.
 
 **SptEditor**
 The graphical editor for a SongPart.
