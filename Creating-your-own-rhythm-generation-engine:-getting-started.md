@@ -20,7 +20,7 @@ The `Rhythm` object describes the rhythm (name, for example "samba-fast", descri
 
 The `MusicGenerator` interface is defined in the `RhythmMusicGeneration` module (`package org.jjazz.rhythmmusicgeneration`).
 
-When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MusicGenerator implementation of the selected rhythm, pass it the context data, wait for the Midi sequence data to be returned, then start the sequence.
+When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MusicGenerator implementation of the selected rhythm, pass it the context data, wait for the music data to be returned, build the Midi sequence from the music data taking into account the playback settings, then start the sequence.
 
 
 
