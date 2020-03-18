@@ -3,20 +3,11 @@ JJazzLab-X relies on the [Netbeans Platform](https://netbeans.org/features/platf
 **ActiveSong** 
 Manage the active song. JJazzLab-X can open several songs in parallel, but only the active one is allowed to send Midi data.
 
-**BaseX** 
-The Netbeans Layer file customizations (layer.xml) plus some generic actions customizations (save, edit, etc.).
-
 **ChordLeadSheet**
 The model for the chord leadsheet: it defines a number of bars and a list of ChordLeadSheetItems : CLI_ChordSymbol (chord symbol at a given position) and CLI_Section (section name and time signatue at a given bar).
 
 **CL_Editor**
 The graphical editor for a ChordLeadSheet object.
-
-**DefaultInstruments**
-Manage the default instruments for each instrument type (drums, keyboard, etc.).
-
-**FileDirectoryManager**
-Manage the various files and directories used by JJazzLab-X.
 
 **Harmony**
 All the harmony related base classes, Note, Degree, TimeSignature, ChordSymbol, ChordType, Scale, etc.
@@ -40,7 +31,7 @@ The model for a rhythm (=a style). Also define the RhythmProvider interface whic
 Manage the available rhythms on the system. Upon startup the RhythmDatabase scans the available RhythmProvider implementations which provide the rhythm instances.
 
 **RhythmMusicGeneration**
-Utility classes for music generation.
+Utility classes for music generation. Defines the MusicGenerator service provider interface.
 
 **Song**
 The model for a song. A song mainly contains a chord leadsheet and a song structure. 
