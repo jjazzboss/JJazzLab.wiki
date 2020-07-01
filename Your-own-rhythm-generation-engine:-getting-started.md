@@ -78,7 +78,7 @@ When user presses the Play button for a given song, JJazzLab-X will:
 - convert the received music data into a Midi sequence
 - play the sequence.
 
-So the `MusicGenerator` is really where the heavy stuff will be done by your engine. There is no synchronization constraint since JJazzLab-X will simply blocks until music generation is complete.  
+So the `MusicGenerator` is really where the heavy stuff will be done by your engine. There is no synchronization constraint since JJazzLab-X will simply block until music generation is complete.  
 
 Note that you can use any technology to perform the generation, including non-Java ones. Only the lightweight API that connects to JJazzLab-X needs to be in Java.
 
