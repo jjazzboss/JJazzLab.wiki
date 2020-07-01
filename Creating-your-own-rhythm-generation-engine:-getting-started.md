@@ -16,17 +16,26 @@ The `RhythmProvider` implementation is responsible to provide:
 
 **Example**: You can find a simple example of a `RhythmProvider` implementation in the `RhythmStubs` module (`package org.jjazz.rhythm.stubs`).
 
-## The Rhythm and MusicGenerator interface
+## The `Rhythm` interface
 
-A `Rhythm` object describes a rhythm (name, for example "samba-fast", description, preferred tempo, ternary/binary feel, ...) and its features : time signature and `RhythmParameters` (e.g. "Variation", "Fill", "Complexity", etc.). 
+A `Rhythm` object describes... a rhythm !
 
-The `RhythmParameters` are the *control knobs* given to the user so he can modulate the rhythm for each song part. There are ready-to-use classes to quickly define your `RhythmParameters`. If you use them the framework will automatically propose the relevant UI widget in the Song Structure Editor. But if you want you can define your own UI widgets.
+- name, for example "samba-fast"
+- description
+- time signature
+- preferred tempo
+- feel : ternary/binary 
+- etc...
 
-These JJazzLab-X will automatically takes care of proposing UI editors for your `RhythmParameters`
+### The `RhythmParameter` interface
 
-Usually the `RhythmParameters` The JJazzLab-X infrastructure will 
+A rhythm also defines `RhythmParameters`, such as "Variation", "Fill", or "Complexity".
 
+The `RhythmParameters` are the *control knobs* given to the user so he can modulate the rhythm for each song part. You see them in the Song Structure Editor, for each Song Part. 
 
+There are ready-to-use classes to quickly define your `RhythmParameters` depending on its type (a boolean value, one value amongst a set of values, etc). When used the framework will automatically show the relevant UI widget in the Song Structure Editor. You can also define your own UI widgets if you prefer.
+
+### MusicGenerators
 
 The rhythm generation engine itself (the algorithm) is provided via a `MusicGenerator` object which must be put in the lookup of the Rhythm object. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
 
