@@ -67,8 +67,7 @@ The object that generates your rhythm music is a `MusicGenerator`. The instance 
 
 When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MusicGenerator implementation of the selected rhythm, pass it the context data, wait for the music data to be returned, build the Midi sequence from the received music data, then start the sequence.
 
-**Example**: You can find a very simple example of a `MusicGenerator` implementation in the `Rhythm` module (`package org.jjazz.rhythm.stubs`).
-
+**Example**: See [DummyGenerator.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/DummyGenerator.java) for a very simple `MusicGenerator` implementation example.
 
 
 
