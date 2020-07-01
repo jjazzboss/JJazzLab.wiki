@@ -65,15 +65,22 @@ There are ready-to-use classes to quickly define your `RhythmParameters` dependi
 
 ## The `MusicGenerator` interface
 
-The object that generates your rhythm music is a `MusicGenerator`. There is no public method to directly retrieve the `MusicGenerator` instance from a `Rhythm`. Instead the `MusicGenerator` instance must be put in the *lookup* of the Rhythm object. This allows for more flexibility than a fixed API: music generation capabilities of a `Rhythm` can change across versions and can be evaluated at runtime by the framework. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
+The object that generates your rhythm music is a `MusicGenerator`. It has just a single method which takes the music generation context as a parameter, and returns the musical phrases (one per track) that make the backing track.
 
-When user presses the Play button for a given song:
+There is no public method to directly retrieve the `MusicGenerator` instance from a `Rhythm`. Instead the `MusicGenerator` instance must be put in the *lookup* of the Rhythm object. This allows for more flexibility than a fixed API: music generation capabilities of a `Rhythm` can change across versions and can be evaluated at runtime by the framework. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
 
-- JJazzLab-X will prepare the [MusicGenerationContext](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/MusicGenerationContext.java) (e.g. mainly a [Song](https://github.com/jjazzboss/JJazzLab-X/blob/master/Song/src/org/jjazz/song/api/Song.java) object which contains a [ChordLeadSheet](https://github.com/jjazzboss/JJazzLab-X/blob/master/ChordLeadSheet/src/org/jjazz/leadsheet/chordleadsheet/api/ChordLeadSheet.java) and a [SongStructure](https://github.com/jjazzboss/JJazzLab-X/blob/master/SongStructure/src/org/jjazz/songstructure/api/SongStructure.java))
+When user presses the Play button for a given song, JJazzLab-X will:
+
+- prepare the [MusicGenerationContext](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/MusicGenerationContext.java) (e.g. mainly a [Song](https://github.com/jjazzboss/JJazzLab-X/blob/master/Song/src/org/jjazz/song/api/Song.java) object which contains a [ChordLeadSheet](https://github.com/jjazzboss/JJazzLab-X/blob/master/ChordLeadSheet/src/org/jjazz/leadsheet/chordleadsheet/api/ChordLeadSheet.java) and a [SongStructure](https://github.com/jjazzboss/JJazzLab-X/blob/master/SongStructure/src/org/jjazz/songstructure/api/SongStructure.java))
 - retrieve the `MusicGenerator` implementation from the lookup of the selected `Rhythm`
 - pass it the context data and ask it to generate the backing track
-- build the Midi sequence from the received music data
+- wait until the `MusicGenerator` has finished the music generation
+- convert the received music data into a Midi sequence
 - play the sequence.
+
+So the `MusicGenerator` is really where the heavy stuff will be done by your engine. There is no synchronization constraint since JJazzLab-X will simply blocks until music generation is complete.  
+
+Note that you can use any technology to perform the generation, including non-Java ones. Only the lightweight API that connects to JJazzLab-X needs to be in Java.
 
 **Example**: See [DummyGenerator.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/DummyGenerator.java) for a very simple `MusicGenerator` implementation example.
 
