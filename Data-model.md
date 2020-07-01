@@ -16,14 +16,14 @@ The [MidiMix](https://github.com/jjazzboss/JJazzLab-X/blob/master/MidiMix/src/or
 
 ### Harmony module
 
-Here you find some supporting classes used in the `Song`: [TimeSignature](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/TimeSignature.java), [ChordSymbol](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/ChordSymbol.java), [Degree](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/Degree.java), etc.
+Supporting classes used in the `Song`: [TimeSignature](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/TimeSignature.java), [ChordSymbol](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/ChordSymbol.java), [Degree](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/Degree.java), etc.
 
 ### RhythmMusicGeneration module
 
-You find here supporting classes useful for your `MusicGenerator`: 
+Supporting classes useful for your `MusicGenerator`: 
 
 - [Phrase](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Phrase.java) and [NoteEvent](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/NoteEvent.java): the `MusicGenerator` needs to create a `Phrase` for each rhythm track.
-- [ContextChordSequence](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/ContextChordSequence.java) A helper class to get the "unrolled" chord leadsheet descrive above.
+- [ContextChordSequence](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/ContextChordSequence.java): a helper class to get the "unrolled" chord leadsheet descrive above.
 - [Grid](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Grid.java): music phrase manipulation methods
 - etc.
 
