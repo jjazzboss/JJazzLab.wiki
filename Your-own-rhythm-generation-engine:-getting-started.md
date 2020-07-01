@@ -61,13 +61,13 @@ Examples of `RhythmParameters` are "Variation", "Fill", or "Complexity".
 
 The `RhythmParameters` are the *control knobs* given to the user so he can modulate the rhythm for each song part. You see them in the Song Structure Editor, for each Song Part. 
 
-There are ready-to-use classes to quickly define your `RhythmParameters` depending on their type (a boolean value, one value amongst a set of values, etc). When used the framework will automatically show the relevant UI widget in the Song Structure Editor. You can also define your own UI widgets if you prefer.
+There are ready-to-use classes to quickly define your `RhythmParameters` depending on their type (a boolean value, one value amongst a set of values, etc). When these classes are used the framework will automatically show the relevant UI widget in the Song Structure Editor. You can also define your own UI widgets if you prefer.
 
 ## The `MusicGenerator` interface
 
-The object that generates your rhythm music is a `MusicGenerator`. The instance must be put in the *lookup* of the Rhythm object. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
+The object that generates your rhythm music is a `MusicGenerator`. There is no public method to directly retrieve the `MusicGenerator` instance from a `Rhythm`. Instead the `MusicGenerator` instance must be put in the *lookup* of the Rhythm object. This allows more flexibility than a fixed API: music generation capabilities of a `Rhythm` can be evaluated at runtime by the framework. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
 
-When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MusicGenerator implementation of the selected rhythm, pass it the context data, wait for the music data to be returned, build the Midi sequence from the received music data, then start the sequence.
+When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MusicGenerator implementation from the lookup of the selected rhythm, pass it the context data, wait for the music data to be returned, build the Midi sequence from the received music data, then start the sequence.
 
 **Example**: See [DummyGenerator.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/DummyGenerator.java) for a very simple `MusicGenerator` implementation example.
 
