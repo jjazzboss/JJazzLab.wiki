@@ -20,5 +20,10 @@ Here you find some supporting classes used in the `Song`: [TimeSignature](https:
 
 ### RhythmMusicGeneration module
 
-You find here supporting classes useful for your `MusicGenerator`: [Phrase](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Phrase.java), [NoteEvent](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/NoteEvent.java), [Grid](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Grid.java), [ContextChordSequence](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/ContextChordSequence.java), etc.
+You find here supporting classes useful for your `MusicGenerator`: 
+
+- [Phrase](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Phrase.java) and [NoteEvent](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/NoteEvent.java): the `MusicGenerator` needs to create a `Phrase` for each rhythm track.
+- [ContextChordSequence](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/ContextChordSequence.java) A helper class to get the "unrolled" chord leadsheet descrive above.
+- [Grid](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Grid.java): music phrase manipulation methods
+- etc.
 
