@@ -32,7 +32,8 @@ The `RhythmProvider` implementation is responsible to provide:
 * The list of file-based `Rhythm` objects provided by this implementation
 * An optional settings dialog to tune the rhythm generation by this object
 
-**Example**: You can find a simple example of a `RhythmProvider` in [this file](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmStubs/src/org/jjazz/rhythm/stubs/RhythmStubProviderImpl.java.)
+**Example**: See [RhythmStubProviderImpl.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmStubs
+/src/org/jjazz/rhythm/stubs/RhythmStubProviderImpl.java) for a simple `RhythmProvider` implementation example.
 
 ## The `Rhythm` interface
 
@@ -46,6 +47,8 @@ A `Rhythm` object describes... a rhythm !
 - etc...
 
 It also defines the `RhythmVoices`, `RhythmParameters`, and a `MusicGenerator`.
+
+**Example**: See [RhythmStub.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmStubs/src/org/jjazz/rhythm/stubs/RhythmStub.java) for a very simple `Rhythm` implementation example.
 
 ## The `RhythmVoice` interface
 
