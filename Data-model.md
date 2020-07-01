@@ -1,8 +1,18 @@
 ## [Song](https://github.com/jjazzboss/JJazzLab-X/blob/master/Song/src/org/jjazz/song/api/Song.java)
 
-A `Song` object is mainly composed a [ChordLeadSheet](https://github.com/jjazzboss/JJazzLab-X/blob/master/ChordLeadSheet/src/org/jjazz/leadsheet/chordleadsheet/api/ChordLeadSheet.java) and a [SongStructure](https://github.com/jjazzboss/JJazzLab-X/blob/master/SongStructure/src/org/jjazz/songstructure/api/SongStructure.java)).
+The `Song` object is the main data model. It is mainly composed of a [ChordLeadSheet](https://github.com/jjazzboss/JJazzLab-X/blob/master/ChordLeadSheet/src/org/jjazz/leadsheet/chordleadsheet/api/ChordLeadSheet.java) and a [SongStructure](https://github.com/jjazzboss/JJazzLab-X/blob/master/SongStructure/src/org/jjazz/songstructure/api/SongStructure.java).
 
 The `ChordLeadSheet` object is the model of the Chord Leadshet Editor. It holds the sections and the chord symbols.
 
 The `SongStructure` object is the model of the Song Structure Editor. It holds the [SongParts](https://github.com/jjazzboss/JJazzLab-X/blob/master/SongStructure/src/org/jjazz/songstructure/api/SongPart.java), each one being linked to a parent section, and each one defining a set of `RhythmParameter` values.
+
+## Helper classes
+
+### Harmony module
+
+Here you find some supporting classes used in the `Song`: [TimeSignature](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/TimeSignature.java), [ChordSymbol](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/ChordSymbol.java), [Degree](https://github.com/jjazzboss/JJazzLab-X/blob/master/Harmony/src/org/jjazz/harmony/Degree.java), etc.
+
+### RhythmMusicGeneration module
+
+You find here supporting classes useful for your `MusicGenerator`: [Phrase](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Phrase.java), [NoteEvent](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/NoteEvent.java), [Grid](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Grid.java), etc.
 
