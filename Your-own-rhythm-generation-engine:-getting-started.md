@@ -59,7 +59,7 @@ Examples of `RhythmParameters` are "Variation", "Fill", or "Complexity".
 
 The `RhythmParameters` are the *control knobs* given to the user so he can modulate the rhythm for each song part. You see them in the Song Structure Editor, for each Song Part. 
 
-There are ready-to-use classes to quickly define your `RhythmParameters` depending on its type (a boolean value, one value amongst a set of values, etc). When used the framework will automatically show the relevant UI widget in the Song Structure Editor. You can also define your own UI widgets if you prefer.
+There are ready-to-use classes to quickly define your `RhythmParameters` depending on their type (a boolean value, one value amongst a set of values, etc). When used the framework will automatically show the relevant UI widget in the Song Structure Editor. You can also define your own UI widgets if you prefer.
 
 ## The `MusicGenerator` interface
 
