@@ -67,7 +67,7 @@ There are ready-to-use classes to quickly define your `RhythmParameters` dependi
 
 The object that generates your rhythm music is a `MusicGenerator`. There is no public method to directly retrieve the `MusicGenerator` instance from a `Rhythm`. Instead the `MusicGenerator` instance must be put in the *lookup* of the Rhythm object. This allows for more flexibility than a fixed API: music generation capabilities of a `Rhythm` can change across versions and can be evaluated at runtime by the framework. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
 
-When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MusicGenerator implementation from the lookup of the selected rhythm, pass it the context data, wait for the music data to be returned, build the Midi sequence from the received music data, then start the sequence.
+When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the `MusicGenerator` implementation from the lookup of the selected `Rhythm`, pass it the context data, wait for the music data to be returned, build the Midi sequence from the received music data, then play the sequence.
 
 **Example**: See [DummyGenerator.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/DummyGenerator.java) for a very simple `MusicGenerator` implementation example.
 
