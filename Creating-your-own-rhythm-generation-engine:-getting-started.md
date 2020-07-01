@@ -1,5 +1,12 @@
 [[https://github.com/jjazzboss/JJazzLab-X/blob/master/Graphics/RhythmPluginsArchitecture.png|alt=Rhythm Plugins Architecture]]
 
+## Architecture
+
+So you'd like to be able to generate your own backings tracks ? You need to develop a *rhythm generation engine*. 
+
+
+From a developer's perspective, the main API you'll be using are found in the Rhyhtm and the RhythmMusicGeneration modules.
+
 ## RhythmProvider interface
 
 Basically you just need to create your own module which provides an implementation of the `RhythmProvider` interface defined in the Rhythm module (`package org.jjazz.rhythm.spi`).
@@ -10,7 +17,7 @@ When user needs to pick up a rhythm, the rhythm selection dialog shows the avail
 
 The `RhythmProvider` implementation is responsible to provide:
 * An `Info` object (name, description, author, version, uniqueId) 
-* The list of built-in Rhythm objects provided by this implementation 
+* The list of built-in `Rhythm` objects provided by this implementation 
 * The list of file-based `Rhythm` objects provided by this implementation
 * An optional settings dialog to tune the rhythm generation by this object
 
@@ -35,7 +42,7 @@ The `RhythmParameters` are the *control knobs* given to the user so he can modul
 
 There are ready-to-use classes to quickly define your `RhythmParameters` depending on its type (a boolean value, one value amongst a set of values, etc). When used the framework will automatically show the relevant UI widget in the Song Structure Editor. You can also define your own UI widgets if you prefer.
 
-### MusicGenerators
+### The `MusicGenerator` interface
 
 The rhythm generation engine itself (the algorithm) is provided via a `MusicGenerator` object which must be put in the lookup of the Rhythm object. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
 
