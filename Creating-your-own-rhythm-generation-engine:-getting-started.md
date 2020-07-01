@@ -1,3 +1,5 @@
+[[https://github.com/jjazzboss/JJazzLab-X/blob/master/Graphics/RhythmPluginsArchitecture.png|alt=Rhythm Plugins Architecture]]
+
 ## RhythmProvider interface
 
 Basically you just need to create your own module which provides an implementation of the `RhythmProvider` interface defined in the Rhythm module (`package org.jjazz.rhythm.spi`).
@@ -15,6 +17,8 @@ The `RhythmProvider` implementation is responsible to provide:
 You can find a very simple example of a `RhythmProvider` implementation in the `RhythmStubs` module (`package org.jjazz.rhythm.stubs`).
 
 ## The Rhythm and MusicGenerator interface
+
+[[https://github.com/jjazzboss/JJazzLab-X/blob/master/Graphics/RhythmGenerationEngine.png|alt=Rhythm Generation Engine]]
 
 The `Rhythm` object describes the rhythm (name, for example "samba-fast", description, preferred tempo, ternary/binary feel, ...) and its features : time signature and music generation parameters. The rhythm generation engine itself (the algorithm) is provided via a `MusicGenerator` object which must be put in the lookup of the Rhythm object. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
 
