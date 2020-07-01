@@ -32,8 +32,7 @@ The `RhythmProvider` implementation is responsible to provide:
 * The list of file-based `Rhythm` objects provided by this implementation
 * An optional settings dialog to tune the rhythm generation by this object
 
-**Example**: See [RhythmStubProviderImpl.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmStubs
-/src/org/jjazz/rhythm/stubs/RhythmStubProviderImpl.java) for a simple `RhythmProvider` implementation example.
+**Example**: See [RhythmStubProviderImpl.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmStubs/src/org/jjazz/rhythm/stubs/RhythmStubProviderImpl.java) for a simple `RhythmProvider` implementation example.
 
 ## The `Rhythm` interface
 
