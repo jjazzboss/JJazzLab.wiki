@@ -32,7 +32,7 @@ The `RhythmProvider` implementation is responsible to provide:
 * The list of file-based `Rhythm` objects provided by this implementation
 * An optional settings dialog to tune the rhythm generation by this object
 
-**Example**: You can find a simple example of a `RhythmProvider` implementation in the `RhythmStubs` module (`package org.jjazz.rhythm.stubs`).
+**Example**: You can find a simple example of a `RhythmProvider` in [this file](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmStubs/src/org/jjazz/rhythm/stubs/RhythmStubProviderImpl.java.)
 
 ## The `Rhythm` interface
 
@@ -63,13 +63,11 @@ There are ready-to-use classes to quickly define your `RhythmParameters` dependi
 
 ## The `MusicGenerator` interface
 
-The rhythm generation engine itself (the algorithm) is provided via a `MusicGenerator` object which must be put in the lookup of the Rhythm object. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
+The object that generates your rhythm music is a `MusicGenerator`. The instance must be put in the *lookup* of the Rhythm object. The general Netbeans lookup mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookup).
 
-The `MusicGenerator` interface is defined in the `RhythmMusicGeneration` module (`package org.jjazz.rhythmmusicgeneration`).
+When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MusicGenerator implementation of the selected rhythm, pass it the context data, wait for the music data to be returned, build the Midi sequence from the received music data, then start the sequence.
 
-When user presses the Play button for a given song, JJazzLab-X will prepare all the context data, retrieve the MusicGenerator implementation of the selected rhythm, pass it the context data, wait for the music data to be returned, build the Midi sequence from the music data taking into account the playback settings, then start the sequence.
-
-
+**Example**: You can find a very simple example of a `MusicGenerator` implementation in the `Rhythm` module (`package org.jjazz.rhythm.stubs`).
 
 
 
