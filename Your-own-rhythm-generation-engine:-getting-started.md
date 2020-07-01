@@ -20,7 +20,7 @@ The algorithmic engine which generates, for a given song, the music of your rhyt
 
 ## The `RhythmProvider` interface
 
-Basically you need to create your own module which provides an implementation of the `RhythmProvider` interface defined in the Rhythm module (`package org.jjazz.rhythm.spi`).
+Basically you need to create your own module which provides an implementation of the `RhythmProvider` interface defined in the Rhythm module.
 
 Your implementation must use the `@ServiceProvider` annotation so that the `RhythmDatabase` instance can automatically find it upon startup. The general Netbeans mechanism used is described [here](http://wiki.netbeans.org/DevFaqLookupDefault). 
 
