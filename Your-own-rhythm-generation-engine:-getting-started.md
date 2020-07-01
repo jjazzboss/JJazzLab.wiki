@@ -69,7 +69,7 @@ The object that generates your rhythm music is a `MusicGenerator`. There is no p
 
 When user presses the Play button for a given song:
 
-- JJazzLab-X will prepare all the context data (`Song`, `MidiMix`, start play measure, etc.)
+- JJazzLab-X will prepare all the context data (e.g. mainly a `Song` object which contains a `ChordLeadSheet` and a `SongStructure`)
 - retrieve the `MusicGenerator` implementation from the lookup of the selected `Rhythm`
 - pass it the context data and ask it to generate the backing track
 - build the Midi sequence from the received music data
