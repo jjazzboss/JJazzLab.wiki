@@ -6,6 +6,8 @@ The `ChordLeadSheet` object is the model of the Chord Leadshet Editor. It holds 
 
 The `SongStructure` object is the model of the Song Structure Editor. It holds the [SongParts](https://github.com/jjazzboss/JJazzLab-X/blob/master/SongStructure/src/org/jjazz/songstructure/api/SongPart.java), each one being linked to a parent section, and each one defining a set of `RhythmParameter` values.
 
+Combining the `SongStructure` and the `ChordLeadSheet` will give you the "unrolled" chord leadsheet for which the backing track must be generated. 
+
 ## `MidiMix` object
 
 The [MidiMix](https://github.com/jjazzboss/JJazzLab-X/blob/master/MidiMix/src/org/jjazz/midimix/MidiMix.java) stores the Midi configuration of a given `Song`. It is mainly used by the framework to control the Midi output device. Your `MusicGenerator` will use it only to retrieve the Midi channel associated to a `Rhythm` track (`RhythmVoice`).
@@ -18,5 +20,5 @@ Here you find some supporting classes used in the `Song`: [TimeSignature](https:
 
 ### RhythmMusicGeneration module
 
-You find here supporting classes useful for your `MusicGenerator`: [Phrase](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Phrase.java), [NoteEvent](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/NoteEvent.java), [Grid](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Grid.java), etc.
+You find here supporting classes useful for your `MusicGenerator`: [Phrase](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Phrase.java), [NoteEvent](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/NoteEvent.java), [Grid](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/Grid.java), [ContextChordSequence](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmMusicGeneration/src/org/jjazz/rhythmmusicgeneration/ContextChordSequence.java), etc.
 
