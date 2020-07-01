@@ -6,6 +6,10 @@ The `ChordLeadSheet` object is the model of the Chord Leadshet Editor. It holds 
 
 The `SongStructure` object is the model of the Song Structure Editor. It holds the [SongParts](https://github.com/jjazzboss/JJazzLab-X/blob/master/SongStructure/src/org/jjazz/songstructure/api/SongPart.java), each one being linked to a parent section, and each one defining a set of `RhythmParameter` values.
 
+## `MidiMix` object
+
+The [MidiMix](https://github.com/jjazzboss/JJazzLab-X/blob/master/MidiMix/src/org/jjazz/midimix/MidiMix.java) stores the Midi configuration of a given `Song`. It is mainly used by the framework to control the Midi output device. Your `MusicGenerator` will use it only to retrieve the Midi channel associated to a `Rhythm` track (`RhythmVoice`).
+
 ## Helper classes
 
 ### Harmony module
