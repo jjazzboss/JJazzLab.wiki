@@ -30,7 +30,7 @@ The `RhythmProvider` implementation is responsible to provide:
 * An `Info` object (name, description, author, version, uniqueId) 
 * The list of built-in `Rhythm` objects provided by this implementation 
 * The list of file-based `Rhythm` objects provided by this implementation
-* An optional settings dialog to tune the rhythm generation by this object
+* An optional settings dialog to tune the rhythm generation engine
 
 **Example**: See [RhythmStubProviderImpl.java](https://github.com/jjazzboss/JJazzLab-X/blob/master/RhythmStubs/src/org/jjazz/rhythm/stubs/RhythmStubProviderImpl.java) for a simple `RhythmProvider` implementation example.
 
