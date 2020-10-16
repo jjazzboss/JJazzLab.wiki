@@ -4,7 +4,7 @@
 
 So you'd like to be able to generate your own backings tracks ? You need to develop a *rhythm generation engine*, and JJazzLab-X will make it easier than you think !
 
-The main APIs you'll be using are found in the Rhyhtm and the RhythmMusicGeneration modules: 
+The main APIs you'll be using are found in the Rhyhtm and RhythmMusicGeneration modules: 
 
 - [RhythmProvider](https://github.com/jjazzboss/JJazzLab-X/blob/master/Rhythm/src/org/jjazz/rhythm/spi/RhythmProvider.java)  
 Give JJazzLab-X access to one or more `Rhythm` objects provided by your engine
